@@ -1,39 +1,20 @@
 ---
 
-<table width="100%" style="background-color:#12141A; border:none;">
+<table>
 <tr>
-<td width="80" valign="top" style="padding:24px 16px 24px 24px; background-color:#12141A;">
+<td width="72">
 <img src="https://raw.githubusercontent.com/danmackenz/foldero/main/brand/foldero-icon.png" alt="Foldero icon" width="52">
 </td>
-<td valign="top" style="padding:24px 24px 24px 0; background-color:#12141A; color:#C9C2AC;">
+<td>
 
-<strong style="color:#F5F1EA; font-size:16px;">Foldero</strong><br>
-<span style="color:#8A8578; font-size:13px;">Agentically orchestrated folder organisation for Claude Code &amp; Cowork</span>
+**Foldero** — Agentically orchestrated folder organisation for Claude Code & Cowork
 
-<br><br>
+[![Version](https://img.shields.io/badge/version-2.1.3-4C8EFF?style=flat-square)](https://github.com/danmackenz/foldero/blob/main/CHANGELOG.md)
+[![License](https://img.shields.io/badge/license-MIT-B98EFF?style=flat-square)](https://github.com/danmackenz/foldero/blob/main/LICENSE)
+[![Platform](https://img.shields.io/badge/macOS-tested-12141A?style=flat-square)](https://github.com/danmackenz/foldero)
 
-<table style="background-color:#12141A; border:none;">
-<tr>
-<td valign="top" style="padding-right:40px; background-color:#12141A;">
-<strong style="color:#E4DFCF; font-size:13px;">RESOURCES</strong><br>
-<a href="Home" style="color:#B98EFF; text-decoration:none;">Home</a><br>
-<a href="Architecture-and-Safety-Model" style="color:#B98EFF; text-decoration:none;">Architecture &amp; Safety Model</a><br>
-<a href="https://github.com/danmackenz/foldero#readme" style="color:#B98EFF; text-decoration:none;">README</a>
-</td>
-<td valign="top" style="padding-right:40px; background-color:#12141A;">
-<strong style="color:#E4DFCF; font-size:13px;">PROJECT</strong><br>
-<a href="https://github.com/danmackenz/foldero" style="color:#B98EFF; text-decoration:none;">Repository</a><br>
-<a href="https://github.com/danmackenz/foldero/blob/main/CHANGELOG.md" style="color:#B98EFF; text-decoration:none;">Changelog</a><br>
-<a href="https://github.com/danmackenz/foldero/issues" style="color:#B98EFF; text-decoration:none;">Issues</a>
-</td>
-<td valign="top" style="background-color:#12141A;">
-<strong style="color:#E4DFCF; font-size:13px;">DETAILS</strong><br>
-<span style="color:#8A8578;">v2.1.3</span><br>
-<span style="color:#8A8578;">MIT licence</span><br>
-<span style="color:#8A8578;">macOS · Windows/Linux untested</span>
-</td>
-</tr>
-</table>
+**Resources:** [Home](Home) · [Architecture & Safety Model](Architecture-and-Safety-Model) · [README](https://github.com/danmackenz/foldero#readme)
+**Project:** [Repository](https://github.com/danmackenz/foldero) · [Changelog](https://github.com/danmackenz/foldero/blob/main/CHANGELOG.md) · [Issues](https://github.com/danmackenz/foldero/issues)
 
 </td>
 </tr>
