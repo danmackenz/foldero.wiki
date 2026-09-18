@@ -1,4 +1,6 @@
-![Foldero](https://raw.githubusercontent.com/danmackenz/foldero/main/brand/foldero-wordmark.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/danmackenz/foldero/main/brand/foldero-wordmark.png" alt="Foldero" width="280">
+</p>
 
 # Architecture & Safety Model
 
@@ -33,4 +35,6 @@ Foldero is designed to be trusted with folders you can't easily reconstruct — 
 
 See the [Home](Home) page for installation and quickstart, or the main [README](https://github.com/danmackenz/foldero#readme) for full skill-by-skill documentation.
 
-![Foldero icon](https://raw.githubusercontent.com/danmackenz/foldero/main/brand/foldero-icon.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/danmackenz/foldero/main/brand/foldero-icon.png" alt="Foldero icon" width="48">
+</p>
