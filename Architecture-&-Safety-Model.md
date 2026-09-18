@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/danmackenz/foldero/main/brand/foldero-wordmark.png" alt="Foldero" width="280">
-</p>
+<img src="https://raw.githubusercontent.com/danmackenz/foldero/main/brand/foldero-wordmark.png" alt="Foldero" width="280" align="left">
+<br clear="left">
 
 # Architecture & Safety Model
 
@@ -34,7 +33,3 @@ These aren't configuration options — they're enforced in every mutating skill'
 Foldero is designed to be trusted with folders you can't easily reconstruct — a decade of photography exports, a shared team drive, a backup disk. The architecture above exists specifically so that trust doesn't have to be blind: every claim on this page is something you can verify by reading a skill's `SKILL.md` directly, since nothing here depends on a hidden step.
 
 See the [Home](Home) page for installation and quickstart, or the main [README](https://github.com/danmackenz/foldero#readme) for full skill-by-skill documentation.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/danmackenz/foldero/main/brand/foldero-icon.png" alt="Foldero icon" width="48">
-</p>
